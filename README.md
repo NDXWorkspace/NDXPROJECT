@@ -1,4 +1,4 @@
-# NDXPROJECT (NDXHUB V8.0 Acrylic Glass Edition)
+# NDXPROJECT (NDXHUB V8.1 Acrylic Glass Edition)
 
 Roblox ScriptHub & utility suite by **NDXWorkspace**, redesigned with an **Acrylic Glassmorphism UI** (inspired by Fluent, Rayfield, WindUI & MacLib), protected with **XyrenzAI Obfuscator v2.0.0-ULTRA** (`VM + SafeEnv`) and **NDX KeySystem** (KeyAuth API v1.2 + Auth Gate v2).
 
