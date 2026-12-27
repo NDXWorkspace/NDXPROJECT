@@ -10,6 +10,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/NDXWorkspace/NDXPROJE
 ## Repository Structure
 | File | Description |
 | :--- | :--- |
-| `keysystem.lua` | Official entrypoint — KeyAuth Login / License / Register with double-verify (`check`), HWID-bound session, and signed one-time token handoff. |
+| `keysystem.lua` | Official entrypoint — KeyAuth v1.2 Login / License / Register, HWID-bound session, and signed one-time token handoff. |
 | `NDXv4.3.lua` | Main Hub (V4.6) — Protected by XyrenzAI VM + Auth Gate (direct execution without KeySystem is blocked). |
+| `AnimalHospital_NDX.lua` | Animal Hospital v2.1 OP + Safe Anti-Ban script (loaded from the Hub's Scripts tab). |
 | `Fly GUI By NeanDX.lua` | Standalone Fly GUI utility (loaded from the Hub's Scripts tab). |
