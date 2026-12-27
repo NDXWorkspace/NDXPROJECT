@@ -1,6 +1,6 @@
-# NDXPROJECT (NDXHUB V8.1 Acrylic Glass Edition)
+# NDXPROJECT (NDXHUB V9.0 Bento Pro & Acrylic Glass Edition)
 
-Roblox ScriptHub & utility suite by **NDXWorkspace**, redesigned with an **Acrylic Glassmorphism UI** (inspired by Fluent, Rayfield, WindUI & MacLib), protected with **XyrenzAI Obfuscator v2.0.0-ULTRA** (`VM + SafeEnv`) and **NDX KeySystem** (KeyAuth API v1.2 + Auth Gate v2).
+Roblox ScriptHub & utility suite by **NDXWorkspace**, built with a multi-component **Bento Pro Dashboard + Acrylic Glassmorphism UI** (Hero Banner, 2x2 Live KPI Grid, 2x2 Quick Action Tiles, Theme Swatch Cards, Segmented Controls, Dual-Action Rows, Keycap Badges, Sidebar Profile Card, Footer Status Bar & Intro Loader), protected with **XyrenzAI Obfuscator v2.0.0-ULTRA** (`VM + SafeEnv`) and **NDX KeySystem** (KeyAuth API v1.2 + Auth Gate v2).
 
 ## Official Loadstring
 ```lua
